@@ -3,11 +3,7 @@
 Created by Christian Vejen Barnkob for the NLP exam.
 
 ## About
-
 This repository has been used to investigate (1) whether combining LLM-produced predictors with feature-based predictors lead to improved predictive performance when trying to guess the required CEFR level to understand a piece of text. (2) Whether using LLM-produced predictors from stronger LLMs results in better predictive performance compared to the predictors from weaker models. (3) Investigating the rating patterns of each model and comparing them to each other to gain insights into whether they are actually capable of estimating the implicitness/abstractness of a text. 
-
-1. What is your code, data and results? And where are your files located?
-2. How do we reproduce your code?
 
 ### Project Overview
 
@@ -20,16 +16,16 @@ The repository has the following structure:
 | `results/` |Main model results|
 | `src/` |Code used in the project|
 
-(src/README.md) contains more detailed information about each coding file.
+Checkout (src/README.md) for a more detailed overview of `src/`.
 
 ## Technical Requirements
 All files in "src" were run on UCloud via the operating system Ubuntu in Coder(version 1.140.0). 
 
-Step 1 in "src" requires a powerful GPU and ran on a NVIDIA B200 MIG with either one slice (Qwen/Qwen2.5-7B-Instruct and Llama-3.1-8B-Instruct) or two slices (Qwen/Qwen2.5-14B-Instruct and Qwen/Qwen3.5-9B). 
+Step 1 in "src" requires a powerful GPU and ran on a NVIDIA B200 MIG with either one slice (`Qwen/Qwen2.5-7B-Instruct` and `meta-llama/Llama-3.1-8B-Instruct`) or two slices (`Qwen/Qwen2.5-14B-Instruct` and `Qwen/Qwen3.5-9B`). 
 
 Step 2 - 6 was run on an AMD EPYC 9535 (4 vCPUs) and 12 GB RAM (DDR5-6000) and can likely be run on a toaster.  
 ## Setup
-Files inside src requires packages from requirements.txt to be installed. It is recommended to install packages using the same version as shown in requirements.txt. 
+Files inside src requires packages from `requirements.txt` to be installed. It is recommended to install packages using the same version as shown in `requirements.txt`. 
 
 The packages can be installed via the 
 
