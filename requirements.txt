@@ -1,9 +1,9 @@
 # Core data & numerics
-numpy==2.5.4
+numpy<2.0
 pandas==3.0.6
-scipy==1.18.1
+scipy
 
-# LLM inference (needed for Step 1, but not for the other steps)
+# LLM inference
 torch
 transformers==5.22.2
 huggingface_hub==2.4.0
