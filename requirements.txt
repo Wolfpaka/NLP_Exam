@@ -1,0 +1,29 @@
+# Core data & numerics
+numpy==2.5.4
+pandas==3.0.6
+scipy==1.18.1
+
+# LLM inference (needed for Step 1, but not for the other steps)
+torch
+transformers==5.22.2
+huggingface_hub==2.4.0
+pyarrow==26.0.1
+tqdm==4.70.1
+
+# Linguistic surface features & collinearity checks
+spacy==3.8.18
+textdescriptives==2.8.4
+statsmodels==0.15.0
+
+# Ordinal regression & evaluation
+mord==0.7
+scikit-learn==1.9.1
+
+# Plotting
+matplotlib==3.11.2
+seaborn==0.13.2
+
+# Notebook execution & progress bars
+ipykernel==7.4.0
+jupyter
+ipywidgets
